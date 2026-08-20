@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CareWell Clinic | Create Account</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+</head>
+
+
+<body>
+
+    <div class="signup-container">
+
+
+        <!-- LEFT SIDE -->
+
+        <div class="signup-left">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    ✚
+                </div>
+
+                <div>
+                    <h2>
+                        CareWell <span>Clinic</span>
+                    </h2>
+
+                    <p>
+                        Compassionate. Reliable. Here for You.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="welcome">
+
+                <h1>
+                    Create Your<br>
+                    <span>Account.</span>
+                </h1>
+
+                <p>
+                    Register your account to easily manage
+                    your appointments and reservations.
+                </p>
+
+
+                <div class="benefit">
+
+                    <span>✓</span>
+
+                    Easy appointment booking
+
+                </div>
+
+
+                <div class="benefit">
+
+                    <span>✓</span>
+
+                    Manage your appointments
+
+                </div>
+
+
+                <div class="benefit">
+
+                    <span>✓</span>
+
+                    Secure account information
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- RIGHT SIDE -->
+
+        <div class="signup-right">
+
+
+            <div class="signup-card">
+
+
+                <div class="user-icon">
+                    ♙
+                </div>
+
+
+                <h2>
+                    Create an Account
+                </h2>
+
+
+                <p class="signup-description">
+                    Please fill in your information below.
+                </p>
+
+
+
+                <!-- SIGN UP FORM -->
+
+                <form id="signupForm">
+
+
+                    <!-- FULL NAME -->
+
+                    <label for="fullname">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+
+
+                    <!-- EMAIL -->
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+
+                    <!-- PHONE -->
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+    type="tel"
+    id="phone"
+    name="phone"
+    placeholder="09XX XXX XXXX"
+    maxlength="11"
+    minlength="11"
+    pattern="[0-9]{11}"
+    inputmode="numeric"
+    required
+>
+
+
+
+                    <!-- USERNAME -->
+
+                    <label for="username">
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Create a username"
+                        required
+                    >
+
+
+
+                    <!-- PASSWORD -->
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="password-container">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            onclick="togglePassword('password', 'showPassword')"
+                            id="showPassword"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- CONFIRM PASSWORD -->
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-container">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            onclick="togglePassword('confirmPassword', 'showConfirmPassword')"
+                            id="showConfirmPassword"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- TERMS -->
+
+                    <label class="terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required
+                        >
+
+                        I agree to the Terms and Conditions.
+
+                    </label>
+
+
+
+                    <!-- BUTTON -->
+
+                    <button
+                        type="submit"
+                        class="signup-button"
+                    >
+                        Create Account
+                    </button>
+
+
+                </form>
+
+
+
+                <!-- LOGIN LINK -->
+
+                <p class="login-link">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </p>
+
+
+                <p class="security">
+
+                    🔒 Your information is secure and confidential.
+
+                </p>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="signup.js"></script>
+
+</body>
+
+</html>

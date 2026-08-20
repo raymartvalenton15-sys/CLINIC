@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareWell Clinic | Appointment & Reservation</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-icon">✚</div>
+
+            <div>
+                <h2>CareWell <span>Clinic</span></h2>
+                
+            </div>
+        </div>
+        
+
+        <nav>
+    <a href="#" onclick="location.reload(); return false;">Home</a>
+
+    <a href="javascript:void(0);">Services</a>
+
+    <a href="javascript:void(0);">Doctors</a>
+
+    <a href="#about">About Us</a>
+
+</nav>
+
+        <div class="nav-right">
+            <span class="phone">🕻 +63 919 670 7355</span>
+            <button class="login-btn" onclick="showLogoutPopup()">
+    ♙ Log Out
+</button>
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <h1>
+                    Your Health,<br>
+                    Our <span>Priority.</span>
+                </h1>
+
+                <p>
+                    Book appointments easily and get the best
+                    care from our trusted doctors.
+                </p>
+
+                <div class="features">
+
+                    <div class="feature">
+                        <div class="feature-icon">▣</div>
+                        <div>
+                            <h3>Easy Booking</h3>
+                            <p>Book your appointment in just a few clicks.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">◷</div>
+                        <div>
+                            <h3>Save Time</h3>
+                            <p>Choose your preferred date and time.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">♡</div>
+                        <div>
+                            <h3>Trusted Care</h3>
+                            <p>Experienced doctors and quality service.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= APPOINTMENT FORM ================= -->
+
+            <div class="appointment-card">
+
+                <div class="appointment-title">
+
+                    <div class="calendar-icon">▣</div>
+
+                    <div>
+                        <h2>Book an Appointment</h2>
+                        <p>Fill in the details below to schedule your visit.</p>
+                    </div>
+
+                </div>
+
+                <form id="appointmentForm">
+
+                    <label for="department">Select Department</label>
+
+                    <select id="department" required>
+                        <option value="">Choose department</option>
+                        <option value="General Consultation">
+                            General Consultation
+                        </option>
+                        <option value="Dental Care">
+                            Dental Care
+                        </option>
+                        <option value="Pediatrics">
+                            Pediatrics
+                        </option>
+                        <option value="Cardiology">
+                            Cardiology
+                        </option>
+                        <option value="Dermatology">
+                            Dermatology
+                        </option>
+                    </select>
+
+
+                    <label for="doctor">Select Doctor</label>
+
+                    <select id="doctor" required>
+    <option value="">Choose a doctor</option>
+    <option value="Dr. Alex Martinez">Dr. Alex Martinez</option>
+    <option value="Dr. Sophia Anderson">Dr. Sophia Anderson</option>
+    <option value="Dr. Daniel Carter">Dr. Daniel Carter</option>
+    <option value="Dr. Emily Williams">Dr. Emily Williams</option>
+</select>
+                    
+
+
+                    <div class="form-row">
+
+                        <div>
+                            <label for="date">Select Date</label>
+
+                            <input
+                                type="date"
+                                id="date"
+                                required
+                            >
+                        </div>
+
+                        <div>
+                            <label for="time">Select Time</label>
+
+                            <select id="time" required>
+
+                                <option value="">
+                                    Select time
+                                </option>
+
+                                <option>9:00 AM</option>
+                                <option>10:00 AM</option>
+                                <option>11:00 AM</option>
+                                <option>1:00 PM</option>
+                                <option>2:00 PM</option>
+                                <option>3:00 PM</option>
+                                <option>4:00 PM</option>
+
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <label for="phoneNumber">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phoneNumber"
+                        placeholder="09XX XXX XXXX"
+                        required
+                    >
+
+
+                    <button
+                        type="submit"
+                        class="book-btn"
+                    >
+                        Book Now
+                    </button>
+
+                    <div class="secure">
+                        🔒 Your information is secure and confidential.
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HOW IT WORKS ================= -->
+
+   <section class="how-section" id="about">
+
+    <h2>How It Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+
+                <div class="step-icon">▣</div>
+
+                <div>
+                    <span>1</span>
+                    <h3>Choose Service</h3>
+                    <p>Select the department you need.</p>
+                </div>
+
+            </div>
+
+
+            <div class="arrow">→</div>
+
+
+            <div class="step">
+
+                <div class="step-icon">♟</div>
+
+                <div>
+                    <span>2</span>
+                    <h3>Pick a Doctor</h3>
+                    <p>Choose your preferred doctor.</p>
+                </div>
+
+            </div>
+
+
+            <div class="arrow">→</div>
+
+
+            <div class="step">
+
+                <div class="step-icon">◷</div>
+
+                <div>
+                    <span>3</span>
+                    <h3>Select Date & Time</h3>
+                    <p>Pick a convenient date and time.</p>
+                </div>
+
+            </div>
+
+
+            <div class="arrow">→</div>
+
+
+            <div class="step">
+
+                <div class="step-icon">✓</div>
+
+                <div>
+                    <span>4</span>
+                    <h3>Confirm Booking</h3>
+                    <p>You'll receive a confirmation.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SERVICES ================= -->
+
+    <section class="services" id="services">
+
+        <div class="service-card">
+
+            <div class="service-icon">▣</div>
+
+            <h3>Modern Facilities</h3>
+
+            <p>
+                Our clinic is equipped with
+                modern facilities for your comfort.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">♟</div>
+
+            <h3>Qualified Doctors</h3>
+
+            <p>
+                Our doctors are highly trained
+                and dedicated to your well-being.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">♡</div>
+
+            <h3>Patient First</h3>
+
+            <p>
+                We prioritize your health and
+                provide personalized care.
+            </p>
+
+        </div>
+
+
+        <div class="help-card" id="contact">
+
+            <h3>Need Help?</h3>
+
+            <p>
+                Our support team is here to assist you.
+            </p>
+
+            <button onclick="contactUs()">
+                Contact Us
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Clinic-0.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
